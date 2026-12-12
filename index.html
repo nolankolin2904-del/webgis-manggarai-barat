@@ -1,42 +1,108 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Web GIS Kabupaten Manggarai Barat</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web GIS Kabupaten Manggarai Barat</title>
 
-  <link rel="stylesheet"
-    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 
-  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <header id="panel">
-    <h1>Peta Luas Desa Kabupaten Manggarai Barat</h1>
-    
 
-<div class="pencarian">
-    <input
-        type="search"
-        id="cari-lokasi"
-        placeholder="Cari nama desa atau kecamatan..."
-    >
-    <button id="tombol-cari">Cari</button>
-</div>
+    <header id="panel">
 
-    <label for="pilih-kecamatan">Kecamatan:</label>
-    <select id="pilih-kecamatan">
-      <option value="">Semua kecamatan</option>
-    </select>
+        <h1>Peta Luas Desa Kabupaten Manggarai Barat</h1>
 
-    <p id="ringkasan">Memuat data...</p>
-  </header>
+        <!-- PENCARIAN DESA DAN KECAMATAN -->
+        <div class="pencarian">
+            <input
+                type="search"
+                id="cari-lokasi"
+                placeholder="Cari nama desa atau kecamatan..."
+            >
+            <button id="tombol-cari">Cari</button>
+        </div>
 
-  <p id="pesan" hidden></p>
-  <div id="map"></div>
+        <!-- FITUR PRAKTIKUM 13 -->
+        <div class="fitur-eksternal">
 
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-  <script src="app.js"></script>
+            <button id="tombol-lokasi">
+                Lokasi Saya
+            </button>
+
+            <button id="tombol-fasilitas">
+                Tampilkan Fasilitas Kesehatan
+            </button>
+
+        </div>
+
+        <!-- PENCARIAN ALAMAT -->
+        <div class="pencarian-alamat">
+
+            <input
+                type="search"
+                id="cari-alamat"
+                placeholder="Cari alamat atau nama tempat..."
+            >
+
+            <button id="tombol-alamat">
+                Cari Alamat
+            </button>
+
+        </div>
+
+        <!-- FITUR RUTE PRAKTIKUM 14 -->
+        <div class="pencarian-rute">
+
+            <input
+                type="text"
+                id="lokasi-awal"
+                placeholder="Masukkan lokasi awal..."
+            >
+
+            <input
+                type="text"
+                id="lokasi-tujuan"
+                placeholder="Masukkan lokasi tujuan..."
+            >
+
+            <button id="tombol-rute">
+                Tampilkan Rute
+            </button>
+
+        </div>
+
+        <p id="info-rute"></p>
+
+        <!-- PILIH KECAMATAN -->
+        <label for="pilih-kecamatan">Kecamatan:</label>
+
+        <select id="pilih-kecamatan">
+            <option value="">Semua kecamatan</option>
+        </select>
+
+        <!-- RINGKASAN PETA -->
+        <p id="ringkasan">Memuat data...</p>
+
+    </header>
+
+    <p id="pesan" hidden></p>
+
+    <div id="map"></div>
+    <section id="panel-kesehatan">
+    <h2>Data Kesehatan Ibu dan Anak Manggarai Barat</h2>
+    <div id="tabel-kesehatan">
+        Data kesehatan sedang dimuat...
+    </div>
+</section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script src="app.js"></script>
+
 </body>
 </html>

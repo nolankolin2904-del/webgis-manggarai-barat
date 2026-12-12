@@ -50,6 +50,7 @@ body {
 /* Peta mengisi sisa tinggi halaman */
 #map {
   flex: 1;
+  min-height: 300px;
 }
 
 /* Legenda */
@@ -86,31 +87,237 @@ body {
   font-weight: bold;
   text-shadow: 0 0 3px #FFFFFF, 0 0 3px #FFFFFF, 0 0 3px #FFFFFF;
 }
-/* Kolom pencarian lokasi */
+
+/* Kolom pencarian desa dan kecamatan */
 .pencarian {
-    display: flex;
-    gap: 8px;
-    margin: 10px 0;
-    max-width: 450px;
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+  max-width: 450px;
 }
 
 #cari-lokasi {
-    flex: 1;
-    padding: 8px 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    font-size: 14px;
+  flex: 1;
+  min-width: 180px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
 }
 
 #tombol-cari {
-    padding: 8px 16px;
-    border: none;
-    border-radius: 5px;
-    background-color: #2874A6;
-    color: white;
-    cursor: pointer;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2874A6;
+  color: white;
+  cursor: pointer;
 }
 
 #tombol-cari:hover {
-    background-color: #1B4F72;
+  background-color: #1B4F72;
+}
+
+/* Tombol fitur Praktikum 13 */
+.fitur-eksternal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+.fitur-eksternal button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2874A6;
+  color: white;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.fitur-eksternal button:hover {
+  background-color: #1B4F72;
+}
+
+/* Pencarian alamat */
+.pencarian-alamat {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 6px 0;
+  max-width: 450px;
+}
+
+#cari-alamat {
+  flex: 1;
+  min-width: 180px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+#tombol-alamat {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2874A6;
+  color: white;
+  cursor: pointer;
+}
+
+#tombol-alamat:hover {
+  background-color: #1B4F72;
+}
+
+/* Tampilan layar kecil */
+@media (max-width: 600px) {
+  #panel {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  #panel h1 {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .pencarian,
+  .pencarian-alamat {
+    width: 100%;
+    max-width: none;
+  }
+
+  .fitur-eksternal {
+    width: 100%;
+  }
+
+  .fitur-eksternal button {
+    flex: 1;
+  }
+}
+
+.ikon-fasilitas-wrapper {
+    background: transparent;
+    border: none;
+}
+
+.ikon-fasilitas {
+    width: 36px;
+    height: 36px;
+    border: 2px solid white;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+}
+
+.ikon-fasilitas span {
+    display: inline-block;
+    transform: rotate(45deg);
+}
+
+.ikon-rumah-sakit {
+    background: #dc3545;
+}
+
+.ikon-apotek {
+    background: #198754;
+}
+
+.ikon-klinik {
+    background: #0d6efd;
+}
+
+/* TAMPILAN TABEL DATA KESEHATAN */
+
+#panel-kesehatan {
+    padding: 12px;
+    margin: 10px 0;
+    background: #f5f8fc;
+    border-top: 2px solid #1F3A5F;
+}
+
+#panel-kesehatan h2 {
+    font-size: 19px;
+    margin: 5px 0 10px;
+    color: #1F3A5F;
+}
+
+.area-scroll-kesehatan {
+    max-height: 210px;
+    overflow-y: auto;
+    overflow-x: auto;
+    border: 1px solid #ccc;
+    background: white;
+}
+
+.tabel-kesehatan {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.tabel-kesehatan th,
+.tabel-kesehatan td {
+    padding: 6px 8px;
+    border: 1px solid #ddd;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.tabel-kesehatan thead th {
+    position: sticky;
+    top: 0;
+    background: #1F3A5F;
+    color: white;
+}
+
+.tabel-kesehatan tfoot th {
+    position: sticky;
+    bottom: 0;
+    background: #dce8f5;
+    color: #1F3A5F;
+}
+
+.sumber-kesehatan {
+    font-size: 11px;
+    color: #555;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+#panel-kesehatan {
+    height: 180px;
+    min-height: 80px;
+    max-height: 400px;
+    overflow-y: auto;
+    resize: vertical;
+    padding: 10px;
+    margin-top: 10px;
+    background: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+#panel-kesehatan h2 {
+    font-size: 18px;
+    margin: 5px 0 10px;
+}
+
+.tabel-kesehatan {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.tabel-kesehatan th,
+.tabel-kesehatan td {
+    padding: 5px;
+    border: 1px solid #cccccc;
+    text-align: center;
 }
