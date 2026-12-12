@@ -1,0 +1,79 @@
+{
+  "nama_data": "Data Kesehatan Ibu dan Anak Manggarai Barat",
+  "sumber_data": {
+    "ibu_hamil": {
+      "tahun": 2024,
+      "sumber": "Dinas Kesehatan Kabupaten Manggarai Barat, Kabupaten Manggarai Barat Dalam Angka 2025, Tabel 4.2.6."
+    },
+    "ibu_menyusui": {
+      "tahun": 2024,
+      "sumber": "Dinas Kesehatan Kabupaten Manggarai Barat, Kabupaten Manggarai Barat Dalam Angka 2025, Tabel 4.2.9."
+    },
+    "balita_stunting": {
+      "tahun": 2022,
+      "sumber": "LPPD Kabupaten Manggarai Barat Tahun 2022, Tabel 2.3.9."
+    }
+  },
+  "data": [
+    {
+      "kecamatan": "Komodo",
+      "ibu_hamil": 1406,
+      "ibu_menyusui": 789,
+      "balita_stunting": 618
+    },
+    {
+      "kecamatan": "Boleng",
+      "ibu_hamil": 481,
+      "ibu_menyusui": 291,
+      "balita_stunting": 120
+    },
+    {
+      "kecamatan": "Sano Nggoang",
+      "ibu_hamil": 361,
+      "ibu_menyusui": 79,
+      "balita_stunting": 332
+    },
+    {
+      "kecamatan": "Mbeliling",
+      "ibu_hamil": 355,
+      "ibu_menyusui": 72,
+      "balita_stunting": 338
+    },
+    {
+      "kecamatan": "Lembor",
+      "ibu_hamil": 827,
+      "ibu_menyusui": 295,
+      "balita_stunting": 627
+    },
+    {
+      "kecamatan": "Welak",
+      "ibu_hamil": 571,
+      "ibu_menyusui": 284,
+      "balita_stunting": 356
+    },
+    {
+      "kecamatan": "Lembor Selatan",
+      "ibu_hamil": 623,
+      "ibu_menyusui": 234,
+      "balita_stunting": 450
+    },
+    {
+      "kecamatan": "Kuwus",
+      "ibu_hamil": 346,
+      "ibu_menyusui": 148,
+      "balita_stunting": 347
+    },
+    {
+      "kecamatan": "Ndoso",
+      "ibu_hamil": 501,
+      "ibu_menyusui": 276,
+      "balita_stunting": 149
+    },
+    {
+      "kecamatan": "Macang Pacar",
+      "ibu_hamil": 406,
+      "ibu_menyusui": 182,
+      "balita_stunting": 374
+    }
+  ]
+}
