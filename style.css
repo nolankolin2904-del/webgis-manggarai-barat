@@ -10,12 +10,12 @@ body {
   flex-direction: column;
 }
 
-/* Panel atas: judul, pilihan kecamatan, dan ringkasan */
+/* Panel atas */
 #panel {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 4px 16px;
+  gap: 8px 16px;
   padding: 8px 14px;
   background: #1F3A5F;
   color: #FFFFFF;
@@ -26,11 +26,43 @@ body {
   font-size: 18px;
 }
 
+/* Kolom pencarian lokasi */
+.pencarian {
+  display: flex;
+  gap: 8px;
+  margin: 4px 0;
+  max-width: 450px;
+}
+
+#cari-lokasi {
+  width: 260px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+#tombol-cari {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: #2874A6;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+#tombol-cari:hover {
+  background-color: #1B4F72;
+}
+
+/* Pilihan kecamatan */
 #panel label,
 #panel select {
   font-size: 14px;
 }
 
+/* Ringkasan data */
 #ringkasan {
   flex-basis: 100%;
   margin: 0;
@@ -85,4 +117,22 @@ body {
   font-size: 12px;
   font-weight: bold;
   text-shadow: 0 0 3px #FFFFFF, 0 0 3px #FFFFFF, 0 0 3px #FFFFFF;
+}
+
+/* Tampilan layar kecil */
+@media (max-width: 600px) {
+  #panel h1 {
+    width: 100%;
+  }
+
+  .pencarian {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #cari-lokasi {
+    width: auto;
+    min-width: 0;
+    flex: 1;
+  }
 }
